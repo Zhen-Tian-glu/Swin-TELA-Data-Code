@@ -10,7 +10,7 @@ This repository contains information about datasets and code related to the stud
 
 ## 📁 Datasets
 
-Two public datasets were used in this study:
+Four public datasets were used in this study:
 
 ### 1. Brain Stroke CT Dataset
 - **Source**: Kaggle  
@@ -23,6 +23,18 @@ Two public datasets were used in this study:
 - **Link**: https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset
 - **Description**: Contains 7,023 brain MRI images spanning four categories: glioma, meningioma, normal, and pituitary tumor.
 - **Citation**: Nickparvar M. Brain Tumor MRI Dataset [dataset], Kaggle, 2025.
+- 
+### 3. Lung Cancer CT Dataset
+- **Source**: Kaggle
+- **Link**: https://www.kaggle.com/datasets/rayhankhan831/lung-cancer-ct-scan-image-for-federated-learning
+- **Description**: Contains 3,206 CT images categorized into three classes: benign, malignant, and normal.
+- **Citation: Khan R**. Lung Cancer CT scan image for Federated Learning [dataset], Kaggle, 2026.
+
+### 4. Kidney Cancer CT Dataset
+- **Source**: Kaggle
+- **Link**: https://www.kaggle.com/datasets/jayaprakashpondy/kidney-cancer-image
+- **Description**: Contains 7,306 CT images categorized into two classes: normal and tumor.
+- **Citation**: Jayaprakashpondy. Kidney Cancer Image [dataset], Kaggle, 2023.
 
 ## 💻 Code Availability
 
